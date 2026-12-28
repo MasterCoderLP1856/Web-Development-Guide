@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+<link rel="stylesheet" href="style.css">
+<a href="index.html">Go Back</a>
+
+</head>
+<body>
+   <h1>How to upload to GitHub</h1>
+   <p>Uploading your code to GitHub is a great way to share your projects with others and collaborate with developers around the world. In this guide, we will walk you through the steps to upload your code to GitHub using Git, a version control system. By following these steps, you'll be able to create a repository, add your files, and push them to GitHub.</p>
+   <h2>Step 1: Create a GitHub Account</h2>
+    <p>If you don't already have a GitHub account, go to <a href="https://github.com/signup" target="_blank">GitHub Signup</a> to create one.</p>
+    <h2>Step 2: Create a New Repository</h2>
+    <p>Once you have a GitHub account, log in and click on the "+" icon in the top right corner of the GitHub homepage. Select "New repository" from the dropdown menu. Give your repository a name, add a description (optional), and choose whether it should be public or private. Click "Create repository" to proceed.</p>
+    <h2>Step 3: Install Git</h2>
+    <p>If you haven't already, download and install Git from <a href="https://git-scm.com/downloads" target="_blank">Git Downloads</a>. Follow the installation instructions for your operating system.</p>
+    <h2>Step 4: Initialize Git in Your Project</h2>
+    <p>Open your terminal or command prompt and navigate to the directory of your project. Run the following command to initialize Git:</p>
+    <pre><code>git init</code></pre>
+    <h2>Step 5: Add Your Files</h2>
+    <p>Add the files you want to upload to GitHub by running the following command:</p>
+    <pre><code>git add .</code></pre>
+    <h2>Step 6: Commit Your Changes</h2>
+    <p>Commit your changes with a descriptive message using the following command:</p>
+    <pre><code>git commit -m "Add my files"</code></pre>
+    <h2>Step 7: Connect to Your GitHub Repository</h2>
+    <p>Copy the URL of your GitHub repository (it should look like <code>https://github.com/username/repository.git</code>) and run the following command:</p>
+    <pre><code>git remote add origin https://github.com/username/repository.git</code></pre>
+    <h2>Step 8: Push Your Changes</h2>
+    <p>Push your changes to GitHub using the following command:</p>
+    <pre><code>git push -u origin main</code></pre>
+    <h2>Conclusion</h2>
+    <p>Congratulations! You have successfully uploaded your code to GitHub. You can now share your repository with others and collaborate on projects. Remember to regularly commit and push your changes to keep your GitHub repository up to date.</p>
+
+</body>
+</html>
