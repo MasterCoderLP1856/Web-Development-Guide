@@ -75,3 +75,42 @@ p {
     color: #ffffff; /* White text */
     font-size: 14px;
 }
+
+
+.course-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr; /* Splits the screen into Left, Middle, Right */
+  align-items: start;                /* Locks both cards to the exact same top height */
+  padding: 20px;
+}
+
+.course-card:nth-child(1) {
+  justify-self: start;               /* Keeps the 1st card on the left */
+}
+
+.course-card:nth-child(2) {
+  justify-self: center;              /* Locks the 2nd card dead center */
+}
+
+.course-card {
+  text-align: center;
+}
+
+.course-card img {
+  width: 220px;                      /* Matches both images to the exact same size */
+  height: 300px;
+  border-radius: 15px;
+  display: block;
+}
+
+.bottomleftp {
+  color: white;
+}
+
+pre {
+  text-align: center;
+}
+
+pre code {
+  font-size: 18px; /* Makes the code text slightly bigger (default is ~13px) */
+}
