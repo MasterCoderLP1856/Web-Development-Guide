@@ -1,0 +1,1 @@
+Hello, and welcome to my first project. I made a small website to help new people learn how to make there own website or Web Development! Just click through the diffrent courses to get started. THIS IS NOT FINISHED!
