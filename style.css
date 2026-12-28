@@ -1,0 +1,77 @@
+body {
+    background-color: #ff9900; /* Soft light gray background */
+    color: #333333;            /* Dark gray text */
+    font-family: Arial, Helvetica, sans-serif; /* Clean, readable font */
+    margin: 40px;              /* Adds breathing room around the edges */
+}
+
+h1 {
+    color: #2563eb;            /* Bright blue heading */
+    font-size: 36px;
+    text-decoration: underline;     /* Underlines the heading for emphasis */
+}
+
+p {
+    font-size: 18px;
+    line-height: 1.6;          /* Increases space between lines of text */
+}
+
+h1 {
+    text-align: center;        /* Centers the paragraph text */
+}
+
+h2 {
+    text-align: center;        /* Centers the paragraph text */
+}
+p {
+    text-align: center;        /* Centers the paragraph text */
+}
+
+
+
+.center-box {
+    text-align: left;          /* Puts the button in the middle */
+    margin: 20px 0;
+}
+
+.image-button {
+    display: inline-block;
+    cursor: pointer;             /* Turns the mouse into a clickable hand */
+    transition: transform 0.2s ease;
+}
+
+.image-button img {
+    width: 200px;                /* Resize your button image here */
+    height: auto;
+    display: block;
+    border-radius: 10px;         /* Optional: rounds the corners slightly */
+}
+
+.image-button:hover {
+    transform: scale(1.05);      /* Slightly grows when you hover over it */
+}
+
+.center-img {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  width: 50%; /* Adjust width as needed; must be less than 100% */
+}
+
+.right-img {
+  float: right;
+  margin-left: 20px; /* Adds space between the text on the left and the image */
+  width: 50%;        /* Keeps your existing width */
+}
+
+.WHAThtmlp{
+    text-align: left;
+}
+
+.bottomleftP {
+    position: absolute;
+    bottom: 10px;
+    left: 10px;
+    color: #ffffff; /* White text */
+    font-size: 14px;
+}
